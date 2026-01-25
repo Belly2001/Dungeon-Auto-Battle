@@ -5,6 +5,9 @@
 #include "Guerrier.h"
 #include "Mage.h"
 #include "Archer.h"
+#include "Paladin.h"      // NOUVEAU
+#include "Assassin.h"     // NOUVEAU
+#include "Druide.h"       // NOUVEAU
 #include <cstdlib>
 #include <ctime>
 

@@ -19,7 +19,7 @@ public:
     // Constructeur
     Hero(string nom, int pv, int attaque, int defense, int vitesse);
 
-    // Destructeur virtuel (bonne pratique avec l'héritage)
+    // Destructeur virtuel 
     virtual ~Hero();
 
     // Getters
