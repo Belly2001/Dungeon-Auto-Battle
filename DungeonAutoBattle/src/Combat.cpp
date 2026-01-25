@@ -136,3 +136,4 @@ int combatEquipes(Joueur& j1, Joueur& j2) {
         return 2;
     }
 }
+
